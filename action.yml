@@ -1,5 +1,5 @@
 name: Deploy to Heaven
-description: Push one commit to a Heaven Computer with a git-only key, and wait until that commit is live.
+description: Legacy SSH deployment for Heaven Computers. For project sandboxes, see the build and test guide in the README.
 branding:
   icon: aperture
   color: black
